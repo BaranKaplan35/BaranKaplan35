@@ -23,10 +23,11 @@ I'm the founder of [Raintiger Studio](https://raintigerstudio.com), a small indi
 - **[Gevrek & Çay Büfe](https://raintigerstudio.com/oyunlar/gevrek-cay-bufe/)**: run a neighborhood tea and snack kiosk
 - **[Çınar Apartmanı](https://raintigerstudio.com/oyunlar/cinar-apartmani/)**: a pixel art mystery about a doorman and his grandfather's notebook
 
-### Training
+### Certificates
 
-- **Web page design with graphics and animation** (HTML, CSS): a 288-hour course over two months, July and August 2025, at Menemen Public Education Centre, certified by the Turkish Ministry of National Education
-- **AI Ethics** (exam score 100/100) and **Game Marketing Basics**: BTK Akademi certificates, December 2026
+- **Web Page Design with Graphics and Animation** (HTML, CSS): certified by the Turkish Ministry of National Education, 288 hours, July and August 2025
+- **AI Ethics**: online course, exam score 100/100, December 2026
+- **Game Marketing Basics**: online course, December 2026
 
 ### What I work with
 
