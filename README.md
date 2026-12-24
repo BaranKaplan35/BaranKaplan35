@@ -19,9 +19,9 @@ Software development student. I like building things where AI meets the real wor
 
 I'm the founder of [Raintiger Studio](https://raintigerstudio.com), a small indie game studio in İzmir. Three Android games in development, all made with Godot:
 
+- **[Sekizinci Fener](https://raintigerstudio.com/en/games/sekizinci-fener/)** (The Eighth Lantern): a comic-book style pirate action game about a boy with an octopus on his shoulder
 - **[Buzul Dalışı](https://raintigerstudio.com/oyunlar/buzul-dalisi/)**: a penguin sliding and diving adventure
 - **[Gevrek & Çay Büfe](https://raintigerstudio.com/oyunlar/gevrek-cay-bufe/)**: run a neighborhood tea and snack kiosk
-- **[Çınar Apartmanı](https://raintigerstudio.com/oyunlar/cinar-apartmani/)**: a pixel art mystery about a doorman and his grandfather's notebook
 
 ### Certificates
 
